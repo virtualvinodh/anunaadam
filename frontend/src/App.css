@@ -1,0 +1,13 @@
+#root {
+  width: 100%;
+  margin: 0 auto;
+}
+
+@media print {
+  header, aside, footer, .inp-text, textarea {
+    display: none !important;
+  }
+  main {
+    padding: 0;
+  }
+}

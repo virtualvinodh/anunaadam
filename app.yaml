@@ -1,27 +1,35 @@
-application: anunaadam
-version: 1
 runtime: php
-api_version: 1
-threadsafe: yes
+env: flex
+
+runtime_config:
+  operating_system: ubuntu22
+  runtime_version: 8.2
 
 handlers:
+- url: /assets
+  static_dir: assets
+
 - url: /images
   static_dir: images
-
-- url: /documents
-  static_dir: documents
-
-- url: /js
-  static_dir: js
 
 - url: /css
   static_dir: css
 
+- url: /js
+  static_dir: js
+
 - url: /fonts
   static_dir: fonts
 
-- url: /(.+?)
-  script: \1.php
+- url: /favicon.ico
+  static_file: favicon.ico
+  upload: favicon.ico
 
 - url: /
-  script: main.php
+  script: index.php
+
+- url: /(.+?)\.php
+  script: \1.php
+
+- url: /(.+?)
+  script: \1.php
