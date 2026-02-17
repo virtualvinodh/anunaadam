@@ -8,3 +8,10 @@ fonts/e-Grantamil.ttf
 fonts/lsansuni.ttf
 
 recaptchakeys.php
+node_modules/
+dist/
+.vite/
+test_output.txt
+public_html/
+frontend/dist/
+packages/anunaadam-tamil-to-ipa/dist/

@@ -1,27 +1,31 @@
-application: anunaadam
-version: 1
-runtime: php
-api_version: 1
-threadsafe: yes
+runtime: php82
 
 handlers:
-- url: /images
-  static_dir: images
-
-- url: /documents
-  static_dir: documents
-
-- url: /js
-  static_dir: js
-
-- url: /css
-  static_dir: css
+- url: /assets
+  static_dir: public_html/assets
 
 - url: /fonts
-  static_dir: fonts
+  static_dir: public_html/fonts
 
-- url: /(.+?)
-  script: \1.php
+- url: /images
+  static_dir: public_html/images
 
-- url: /
-  script: main.php
+- url: /manifest.webmanifest
+  static_files: public_html/manifest.webmanifest
+  upload: public_html/manifest.webmanifest
+
+- url: /sw.js
+  static_files: public_html/sw.js
+  upload: public_html/sw.js
+
+- url: /registerSW.js
+  static_files: public_html/registerSW.js
+  upload: public_html/registerSW.js
+
+- url: /workbox-(.*)\.js
+  static_files: public_html/workbox-\1.js
+  upload: public_html/workbox-.*\.js
+
+- url: /.*
+  static_files: public_html/index.html
+  upload: public_html/index.html
