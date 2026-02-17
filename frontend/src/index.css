@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased text-slate-900 bg-white dark:bg-slate-950 dark:text-slate-100;
+  }
+}
+
+.ipa-text {
+  font-family: 'DejaVu Sans', 'Andika', 'Gentium Plus', 'Arial Unicode MS', sans-serif;
+}
+
+ruby rt {
+  @apply text-xs text-blue-600 dark:text-blue-400 font-medium;
+}

@@ -1,0 +1,18 @@
+{
+  "name": "anunaadam-tamil-to-ipa",
+  "version": "1.0.0",
+  "description": "Tamil to IPA transcription logic",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "keywords": ["tamil", "ipa", "transcription", "linguistics"],
+  "author": "Vinodh Rajan",
+  "license": "AGPL-3.0",
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.1"
+  }
+}
